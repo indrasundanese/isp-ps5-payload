@@ -6,15 +6,6 @@ Payload untuk memasang patch terjemahan **Bahasa Indonesia** pada game PS4 yang 
 
 Riwayat perubahan ada di halaman [Releases](https://github.com/indrasundanese/isp-ps5-payload/releases).
 
-## Game yang didukung
-
-| Game | Title ID | Versi game | Patch |
-|---|---|---|---|
-| Gintama Rumble | CUSA08278 | 01.01 | Gratis |
-| Red Dead Redemption 2 | CUSA08519 | 01.32 | Gratis (sebagian teks) / Berbayar (penuh) |
-
-Title ID dan versi game harus sama persis.
-
 ## Yang dibutuhkan
 
 - PS5 yang sudah jailbreak, dengan kstuff aktif. Baru diuji di firmware **14.42**; firmware lain belum diuji.
@@ -54,17 +45,11 @@ Jika muncul tulisan **Payload DIBLOKIR (usang)**, versi itu tidak bisa lagi mema
 ## Perlu diketahui
 
 - Izin dan patch terikat ke satu konsol, jadi tidak bisa disalin ke PS5 lain.
-- Izin diperiksa ke server saat payload berjalan dan setiap 30 menit selama bermain.
-- Payload mengirim **Console ID** ke server untuk memeriksa izin. Server juga mencatat alamat IP. Jangan bagikan Console ID di tempat umum.
-- Repo ini tidak berisi game atau file game. Gunakan game milikmu sendiri.
-- Gunakan dengan risiko sendiri. Jangan dipakai untuk Red Dead Online.
-- Proyek ini tidak berafiliasi dengan Sony, Rockstar Games, atau Bandai Namco.
 
 ## Dukungan
 
 - Website: [www.indrasundanese.com](https://www.indrasundanese.com)
 - Discord: [discord.indrasundanese.com](https://discord.indrasundanese.com)
-- WhatsApp KEY: 085890801606
 
 ## Kredit
 
