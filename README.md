@@ -8,7 +8,7 @@ Riwayat perubahan ada di halaman [Releases](https://github.com/indrasundanese/is
 
 ## Yang dibutuhkan
 
-- PS5 yang sudah jailbreak, dengan kstuff aktif. Baru diuji di firmware **14.42**; firmware lain belum diuji.
+- PS5 yang sudah jailbreak, dengan kstuff aktif. Baru ditest di firmware **14.42**; firmware lain belum ditest.
 - Payload Manager atau cara lain untuk menjalankan file `.elf`.
 - Game PS4 yang didukung sudah terpasang di PS5.
 - Koneksi internet, juga selama bermain.
