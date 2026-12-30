@@ -49,7 +49,6 @@ Jika muncul tulisan **Payload DIBLOKIR (usang)**, versi itu tidak bisa lagi mema
 ## Dukungan
 
 - Website: [www.indrasundanese.com](https://www.indrasundanese.com)
-- Discord: [discord.indrasundanese.com](https://discord.indrasundanese.com)
 
 ## Kredit
 
